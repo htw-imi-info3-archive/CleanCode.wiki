@@ -10,5 +10,5 @@ Welcome to the CleanCode wiki!
 | 6  | chapter07-error-handling.pdf | Huda, Matthias|
 | 7  | chapter10-classes.pdf        | Anna, Daniil, Pascal |
 | 8  | chapter17-part1.pdf          | Veronika, Lisa |
-| 9  | chapter17-part2.pdf          | (put your names here) |
+| 9  | chapter17-part2.pdf          | Tobias, Duc |
 | 10 | chapter17-part3.pdf          | (put your names here) |
