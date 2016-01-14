@@ -2,10 +2,10 @@ Welcome to the CleanCode wiki!
 
 | No | Chapter                      |         Names         |
 |:---|:-----------------------------|:---------------------:|
-| 1  | chapter02-names.pdf          | (put your names here) |
-| 2  | chapter03-1-functions-1.pdf  | (put your names here) |
+| 1  | chapter02-names.pdf          | Jonas, Philip |
+| 2  | chapter03-1-functions-1.pdf  | Jennifer, Nathalie, Hördis |
 | 3  | chapter03-2-functions-2.pdf  | (put your names here) |
-| 4  | chapter04-comments.pdf       | (put your names here) |
+| 4  | chapter04-comments.pdf       | Timur, Ole |
 | 5  | chapter05-formatting.pdf     | (put your names here) |
 | 6  | chapter07-error-handling.pdf | (put your names here) |
 | 7  | chapter10-classes.pdf        | Anna, Daniil, Pascal |
