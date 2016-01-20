@@ -2,7 +2,7 @@ Welcome to the CleanCode wiki!
 
 | No | Chapter                      |         Names         |
 |:---|:-----------------------------|:---------------------:|
-| 1  | chapter02-names.pdf          | Jonas, Philip |
+| 1  | chapter02-names.pdf          | Jonas, Tatsiana, Philip |
 | 2  | chapter03-1-functions-1.pdf  | Jennifer, Nathalie, Hördis |
 | 3  | chapter03-2-functions-2.pdf  | Julia, Eko|
 | 4  | chapter04-comments.pdf       | Timur, Ole |
