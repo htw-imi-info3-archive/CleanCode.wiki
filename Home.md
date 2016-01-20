@@ -5,7 +5,7 @@ Welcome to the CleanCode wiki!
 | 1  | chapter02-names.pdf          | Jonas, Tatsiana, Philip |
 | 2  | chapter03-1-functions-1.pdf  | Jennifer, Nathalie, Hördis |
 | 3  | chapter03-2-functions-2.pdf  | Julia, Eko|
-| 4  | chapter04-comments.pdf       | Timur, Ole |
+| 4  | chapter04-comments.pdf       | Timur, Ole , Johannes |
 | 5  | chapter05-formatting.pdf     | Adrian, Keoma |
 | 6  | chapter07-error-handling.pdf | Huda, Matthias|
 | 7  | chapter10-classes.pdf        | Anna, Daniil, Pascal |
