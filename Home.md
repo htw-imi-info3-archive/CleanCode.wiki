@@ -1,4 +1,4 @@
-Welcome to the CleanCode wiki!
+Welcome to the CleanCode wiki! In order to be able to see the posters you have to be logged into Moodle and be a member of the Info3 class!
 
 | No | Chapter                      |         Names         |     Poster |
 |:---|:-----------------------------|:---------------------:|:---------------------:|
